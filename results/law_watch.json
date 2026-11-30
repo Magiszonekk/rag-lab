@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "acts": {
   "vat": {
    "name": "Ustawa o podatku od towarów i usług",
@@ -14,6 +14,13 @@
      "announced": "2026-10-08",
      "in_force_from": "2026-11-18",
      "already_in_force": true
+    },
+    {
+     "eli": "DU/2026/1556",
+     "title": "Ustawa z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami",
+     "announced": "2026-10-22",
+     "in_force_from": "2026-12-10",
+     "already_in_force": false
     },
     {
      "eli": "DU/2026/1509",
@@ -82,6 +89,27 @@
      "already_in_force": false
     },
     {
+     "eli": "DU/2026/1556",
+     "title": "Ustawa z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami",
+     "announced": "2026-10-22",
+     "in_force_from": "2026-12-10",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1542",
+     "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o wspieraniu nowych inwestycji oraz niektórych innych ustaw",
+     "announced": "2026-10-22",
+     "in_force_from": "2027-01-01",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1541",
+     "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektóry",
+     "announced": "2026-10-22",
+     "in_force_from": "2027-01-01",
+     "already_in_force": false
+    },
+    {
      "eli": "DU/2026/1354",
      "title": "Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatkach i opłatach lokalnych, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku od czynności cywilnoprawnych",
      "announced": "2026-09-18",
@@ -137,6 +165,13 @@
      "eli": "DU/2026/875",
      "title": "Ustawa z dnia 11 czerwca 2026 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnych w sprawach rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco",
      "announced": "2026-06-11",
+     "in_force_from": "2027-01-01",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1542",
+     "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o wspieraniu nowych inwestycji oraz niektórych innych ustaw",
+     "announced": "2026-10-22",
      "in_force_from": "2027-01-01",
      "already_in_force": false
     },
