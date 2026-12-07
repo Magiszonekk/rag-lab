@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "acts": {
   "vat": {
    "name": "Ustawa o podatku od towarów i usług",
@@ -86,13 +86,34 @@
      "title": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw",
      "announced": "2026-09-04",
      "in_force_from": "2026-12-01",
-     "already_in_force": false
+     "already_in_force": true
     },
     {
      "eli": "DU/2026/1556",
      "title": "Ustawa z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami",
      "announced": "2026-10-22",
      "in_force_from": "2026-12-10",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1609",
+     "title": "Ustawa z dnia 8 października 2026 r. o pomocy beneficjentom - osobom fizycznym poszkodowanym w związku z realizacją Programu Priorytetowego \"Czyste Powietrze\"",
+     "announced": "2026-10-08",
+     "in_force_from": "2026-12-18",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1586",
+     "title": "Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+     "announced": "2026-11-05",
+     "in_force_from": "2027-01-01",
+     "already_in_force": false
+    },
+    {
+     "eli": "DU/2026/1585",
+     "title": "Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych p",
+     "announced": "2026-11-05",
+     "in_force_from": "2027-01-01",
      "already_in_force": false
     },
     {
